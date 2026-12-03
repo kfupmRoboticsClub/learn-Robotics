@@ -30,6 +30,7 @@ with ROS and Autoware](https://www.apex.ai/autoware-course)
    - [Localization, Navigation and SLAM  in ROS 
 ](https://www.udemy.com/course/ros-navigation/)
    - [Vision, Planning and Control in Aerial Robotics](https://cmsc828t.github.io/)
+   - [BotsTest](https://botstest.com/) – [Navigation, mapping, and localization project guide](https://botstest.com/roadmaps/build/navigation-mapping-localization/)
 
   ### Path planning & loclazation
    - [What is Path planning for Robotics?](https://www.youtube.com/watch?v=Yse_YDpmsBM) 
